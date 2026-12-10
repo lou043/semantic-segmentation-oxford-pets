@@ -12,3 +12,5 @@ __pycache__/
 *.tar.gz
 *.pt
 .DS_Store
+.~*
+~$*.docx
