@@ -1,0 +1,14 @@
+.venv/
+.venv_old/
+data/
+runs/
+runs_seed1/
+runs_seed2/
+runs_smoke/
+results_smoke/
+.aws/
+__pycache__/
+*.pyc
+*.tar.gz
+*.pt
+.DS_Store

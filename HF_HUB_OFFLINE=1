@@ -1,0 +1,5 @@
+[segformer_b0] device=mps  pretrained=True  epochs=11  bs=8  img=256  lr=0.0003
+train/val/test images: 3312/368/3669
+parameters: 3.71 M
+Resuming from epoch 11 (best val mIoU so far 0.7996)
+[segformer_b0] TEST  mIoU=0.8113  pixAcc=0.9332  mDice=0.8886  FPS=115.4  params=3.7M  train=178.6 min  (best epoch 11)
